@@ -1,6 +1,7 @@
 .env
 credentials.json
 token.json
+gcp-credentials.json
 temp/
 ai_instructions.txt
 .venv/
