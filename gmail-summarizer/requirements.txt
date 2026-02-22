@@ -1,0 +1,10 @@
+google-auth==2.27.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.116.0
+google-cloud-aiplatform>=1.59.0,<3
+python-dotenv==1.0.1
+slack-sdk==3.26.2
+beautifulsoup4==4.12.3
+lxml==5.1.0
+

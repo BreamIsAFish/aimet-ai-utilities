@@ -1,0 +1,11 @@
+.env
+credentials.json
+token.json
+temp/
+ai_instructions.txt
+.venv/
+*.pyc
+__pycache__/
+*.log
+.DS_Store
+

@@ -1,0 +1,12 @@
+# Custom instructions / constraints for the AI
+# Copy this file to ai_instructions.txt and edit. Its contents are sent to Gemini
+# along with the emails so you can tailor prioritization and summaries.
+#
+# Examples:
+# - "Always treat emails from security@company.com as HIGH priority."
+# - "Summaries should be in Thai."
+# - "Ignore newsletters from marketing@; mark them LOW."
+# - "Emails about 'subscription' or 'billing' are HIGH; 'report' or 'digest' are LOW."
+
+Treat anything from security@ or containing "outage" or "incident" as HIGH.
+Keep summaries to one short sentence when possible.
